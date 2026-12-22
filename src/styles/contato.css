@@ -1,0 +1,101 @@
+/* MINHA CONTA E CONTATO */
+
+.secao-cereja {
+  max-width: 1200px;
+  margin: 55px auto;
+  padding: 0 35px;
+}
+
+.secao-cereja h2 {
+  color: var(--vinho);
+  font-family: "Pacifico", cursive;
+  font-size: 35px;
+  margin-bottom: 12px;
+}
+
+.secao-cereja > p {
+  color: var(--texto);
+  margin-bottom: 8px;
+}
+
+.acesso-opcoes {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.acesso-opcoes button {
+  padding: 10px 22px;
+  border: 1px solid var(--rosa);
+  border-radius: 30px;
+  background: white;
+  color: var(--vinho);
+  font-size: 14px;
+  font-weight: 800;
+  transition: 0.25s;
+}
+
+.acesso-opcoes button:hover {
+  background: var(--pink);
+  color: white;
+  border-color: var(--pink);
+}
+
+/* FORMULÁRIO */
+
+.formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 480px;
+  margin-top: 25px;
+}
+
+.formulario input,
+.formulario textarea {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #f4c4d4;
+  border-radius: 14px;
+  background: white;
+  color: var(--texto);
+  font-family: inherit;
+  font-size: 15px;
+}
+
+.formulario input:focus,
+.formulario textarea:focus {
+  outline: none;
+  border-color: var(--pink);
+  box-shadow: 0 0 0 3px rgba(233, 79, 131, 0.1);
+}
+
+.formulario textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.formulario button {
+  padding: 14px;
+  border: none;
+  border-radius: 30px;
+  background: var(--pink);
+  color: white;
+  font-size: 16px;
+  font-weight: 900;
+  transition: 0.25s;
+}
+
+.formulario button:hover {
+  background: var(--pink-escuro);
+}
+
+.erro {
+  color: #c0395b;
+  margin-top: 10px;
+}
+
+.sucesso {
+  color: #39845b;
+  margin-top: 10px;
+}

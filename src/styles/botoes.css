@@ -1,0 +1,59 @@
+/* SELO */
+
+.selo {
+  display: inline-block;
+  padding: 9px 20px;
+  margin-bottom: 25px;
+  background: white;
+  border: 1px solid #ffd0df;
+  border-radius: 30px;
+  color: var(--pink-escuro);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+/* BOTÕES */
+
+.btn-catalogo,
+.btn-pedido {
+  padding: 15px 30px;
+  border-radius: 35px;
+  font-size: 15px;
+  font-weight: 900;
+  transition: 0.3s;
+}
+
+.btn-catalogo {
+  background: var(--pink);
+  color: white;
+  border: 2px solid var(--pink);
+  box-shadow: 0 7px 18px rgba(233, 79, 131, 0.25);
+}
+
+.btn-catalogo:hover {
+  background: var(--pink-escuro);
+  transform: translateY(-3px);
+}
+
+.btn-pedido {
+  background: white;
+  color: var(--pink-escuro);
+  border: 2px solid var(--rosa);
+}
+
+.btn-pedido:hover {
+  background: var(--rosa-claro);
+  transform: translateY(-3px);
+}
+
+.seta {
+  display: inline-grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  margin-left: 8px;
+  border-radius: 50%;
+  background: white;
+  color: var(--pink-escuro);
+  font-size: 14px;
+}

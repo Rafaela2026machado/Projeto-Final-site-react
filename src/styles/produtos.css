@@ -1,0 +1,138 @@
+/* PRODUTOS (CatalogoArco) */
+
+.produtos {
+  width: 100%;
+  margin: 55px 0;
+  padding: 0 35px;
+}
+
+.produtos-titulo {
+  margin-bottom: 20px;
+}
+
+.produtos-titulo h2 {
+  margin-bottom: 5px;
+}
+
+.produtos-titulo p {
+  color: var(--texto);
+  font-size: 15px;
+}
+
+.catalogo-arco {
+  width: 100%;
+  padding: 35px;
+  margin: 35px auto;
+}
+
+.catalogo-arco-topo {
+  margin-bottom: 25px;
+}
+
+.catalogo-arco-topo h2 {
+  color: var(--vinho);
+  font-family: "Pacifico", cursive;
+  font-size: 35px;
+}
+
+.catalogo-arco-topo p {
+  color: var(--texto);
+  margin-top: 8px;
+}
+
+.catalogo-filtros {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.catalogo-filtro {
+  padding: 10px 20px;
+  border: 1px solid var(--rosa);
+  border-radius: 30px;
+  background: white;
+  color: var(--vinho);
+  font-weight: 800;
+  transition: 0.25s;
+}
+
+.catalogo-filtro:hover,
+.catalogo-filtro.ativo {
+  background: var(--pink);
+  color: white;
+  border-color: var(--pink);
+}
+
+.catalogo-arco-grade {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+}
+
+/* CARD DE DOCE (CatalogoArco) */
+
+.doce-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  background: white;
+  border: 1px solid #ffe0eb;
+  border-radius: 25px;
+  padding: 18px;
+  box-shadow: var(--sombra);
+  transition: 0.25s;
+}
+
+.doce-card:hover {
+  transform: translateY(-5px);
+}
+
+.doce-card img {
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 50%;
+  background: #fff8fb;
+  border: 3px solid #ffe0eb;
+  box-shadow: 0 4px 12px rgba(180, 75, 115, 0.12);
+  margin: 0 auto 12px;
+}
+
+.doce-card h3 {
+  color: var(--vinho);
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.doce-card p {
+  color: #92717e;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 12px;
+}
+
+.doce-card-preco {
+  display: block;
+  color: var(--pink-escuro);
+  font-size: 18px;
+  font-weight: 900;
+  margin: 12px 0;
+}
+
+.doce-card-btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 25px;
+  background: var(--pink);
+  color: white;
+  font-weight: 900;
+  transition: 0.25s;
+}
+
+.doce-card-btn:hover {
+  background: var(--pink-escuro);
+}

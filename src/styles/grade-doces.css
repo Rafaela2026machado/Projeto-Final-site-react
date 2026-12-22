@@ -1,0 +1,69 @@
+/* GRADE DE DOCES (Contato) */
+
+.grade-doces {
+  width: 100%;
+  padding: 0 35px;
+}
+
+.grade-doces-lista {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.grade-doce-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 18px;
+  background: white;
+  border: 1px solid #ffe0eb;
+  border-radius: 25px;
+  box-shadow: var(--sombra);
+  transition: 0.25s;
+}
+
+.grade-doce-card:hover {
+  transform: translateY(-5px);
+}
+
+.grade-doce-card img {
+  width: 110px;
+  height: 110px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 50%;
+  background: #fff8fb;
+  border: 3px solid #ffe0eb;
+  box-shadow: 0 4px 12px rgba(180, 75, 115, 0.12);
+  margin-bottom: 12px;
+}
+
+.grade-doce-card h3 {
+  color: var(--vinho);
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+
+.grade-doce-card span {
+  display: block;
+  color: var(--pink-escuro);
+  font-weight: 900;
+  margin-bottom: 10px;
+}
+
+.grade-doce-card button {
+  border: none;
+  background: var(--pink);
+  color: white;
+  padding: 10px 20px;
+  border-radius: 30px;
+  font-weight: 800;
+  font-size: 13px;
+  transition: 0.25s;
+}
+
+.grade-doce-card button:hover {
+  background: var(--pink-escuro);
+}

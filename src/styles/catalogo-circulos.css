@@ -1,0 +1,99 @@
+/* CATÁLOGO CIRCULAR (Home) */
+
+.catalogo-circulos {
+  width: 100%;
+  margin: 40px auto;
+  padding: 30px 35px;
+}
+
+.catalogo-circulos-topo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.catalogo-circulos-topo h2 {
+  color: var(--vinho);
+  font-family: "Pacifico", cursive;
+  font-size: 30px;
+}
+
+.catalogo-setas {
+  display: flex;
+  gap: 10px;
+}
+
+.catalogo-setas button {
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--rosa);
+  border-radius: 50%;
+  background: white;
+  color: var(--pink-escuro);
+  font-size: 23px;
+  transition: 0.25s;
+}
+
+.catalogo-setas button:hover {
+  background: var(--rosa-claro);
+}
+
+.catalogo-circulos-trilho {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 15px 8px 20px;
+  scroll-behavior: smooth;
+  scrollbar-width: thin;
+  scroll-snap-type: x mandatory;
+}
+
+.catalogo-circulo {
+  flex: 0 0 150px;
+  min-width: 150px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 9px;
+  padding: 15px 10px;
+  border: 1px solid #ffe0eb;
+  border-radius: 25px;
+  background: white;
+  box-shadow: var(--sombra);
+  transition: 0.25s;
+  scroll-snap-align: start;
+}
+
+.catalogo-circulo:hover,
+.catalogo-circulo.ativo {
+  transform: translateY(-5px);
+  border-color: var(--rosa);
+  box-shadow: 0 10px 25px rgba(180, 75, 115, 0.18);
+}
+
+.catalogo-circulo img {
+  width: 110px;
+  height: 110px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 50%;
+  background: #fff8fb;
+  border: 3px solid #ffe0eb;
+  box-shadow: 0 4px 12px rgba(180, 75, 115, 0.12);
+}
+
+.catalogo-circulo-nome {
+  color: var(--vinho);
+  font-size: 14px;
+  font-weight: 900;
+  text-align: center;
+}
+
+.catalogo-circulo-preco {
+  color: var(--pink-escuro);
+  font-size: 14px;
+  font-weight: 900;
+}

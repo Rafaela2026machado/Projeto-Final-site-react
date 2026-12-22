@@ -1,0 +1,135 @@
+/* CARRINHO */
+
+.carrinho-lista {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin: 25px 0;
+}
+
+.item-carrinho {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  background: white;
+  border: 1px solid #ffe0eb;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: var(--sombra);
+}
+
+.item-info {
+  flex: 1 1 200px;
+}
+
+.item-info h3 {
+  color: var(--vinho);
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+
+.item-info span {
+  color: #92717e;
+  font-size: 14px;
+}
+
+.item-quantidade {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.item-quantidade button {
+  width: 34px;
+  height: 34px;
+  border: 1px solid var(--rosa);
+  border-radius: 50%;
+  background: white;
+  color: var(--pink-escuro);
+  font-size: 18px;
+}
+
+.item-quantidade button:hover {
+  background: var(--rosa-claro);
+}
+
+.item-subtotal {
+  min-width: 90px;
+  text-align: right;
+  color: var(--pink-escuro);
+  font-weight: 900;
+}
+
+.btn-remover {
+  border: none;
+  background: transparent;
+  color: #c0395b;
+  font-size: 14px;
+  text-decoration: underline;
+}
+
+.carrinho-total {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  color: var(--vinho);
+  font-size: 22px;
+  font-weight: 900;
+}
+
+.carrinho-vazio {
+  color: #92717e;
+  margin-bottom: 20px;
+}
+
+.pagina > .sucesso {
+  margin-bottom: 20px;
+}
+
+/* CARRINHO FLUTUANTE */
+
+.botao-carrinho {
+  position: fixed;
+  right: 28px;
+  bottom: 28px;
+  z-index: 100;
+  width: 65px;
+  height: 65px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 3px solid white;
+  border-radius: 50%;
+  background: var(--pink);
+  color: white;
+  box-shadow: 0 7px 22px rgba(233, 79, 131, 0.35);
+  transition: 0.3s;
+}
+
+.botao-carrinho:hover {
+  background: var(--pink-escuro);
+  transform: scale(1.08);
+}
+
+.botao-carrinho-contador {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  min-width: 24px;
+  height: 24px;
+  padding: 0 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: white;
+  color: var(--pink-escuro);
+  border: 2px solid var(--rosa);
+  font-size: 13px;
+  font-weight: 900;
+}
