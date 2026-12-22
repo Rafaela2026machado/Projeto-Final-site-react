@@ -1,0 +1,15 @@
+/* PÁGINAS */
+
+.pagina {
+  max-width: 1200px;
+  min-height: 450px;
+  margin: 55px auto;
+  padding: 0 35px;
+}
+
+.pagina h2 {
+  color: var(--vinho);
+  font-family: "Pacifico", cursive;
+  font-size: 35px;
+  margin-bottom: 22px;
+}

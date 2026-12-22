@@ -1,0 +1,29 @@
+/* SOBRE */
+
+.sobre-loja {
+  width: 100%;
+  max-width: 1000px;
+  margin: 50px auto;
+  padding: 30px;
+  text-align: center;
+}
+
+.sobre-texto {
+  width: 100%;
+  max-width: 750px;
+  margin: 0 auto;
+}
+
+.sobre-texto h2 {
+  color: var(--vinho);
+  font-family: "Pacifico", cursive;
+  font-size: 35px;
+  margin-bottom: 20px;
+}
+
+.sobre-texto p {
+  color: var(--texto);
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 15px;
+}

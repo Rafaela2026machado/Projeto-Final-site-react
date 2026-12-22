@@ -1,0 +1,32 @@
+@import url("https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&family=Pacifico&display=swap");
+
+:root {
+  --rosa-claro: #fff0f5;
+  --rosa-fundo: #fff8fb;
+  --rosa: #f48aaa;
+  --pink: #e94f83;
+  --pink-escuro: #c93669;
+  --vinho: #812c4c;
+  --texto: #684452;
+  --creme: #fff9ee;
+  --manteiga: #fbe9b7;
+  --sombra: 0 8px 25px rgba(180, 75, 115, 0.12);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Nunito", sans-serif;
+  background: var(--rosa-fundo);
+  color: var(--texto);
+  overflow-x: hidden;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
